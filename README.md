@@ -1,2 +1,2 @@
 # Credit-Risk-Modeling-Loan-Default-Prediction-with-Explainable-ML
-Predict whether a credit card client will default using demographic and financial behavior data.
+Predict borrower default risk using financial and behavioral features, with explainable ML (e.g., SHAP) to support transparent, risk-based approval and rejection decisions.
